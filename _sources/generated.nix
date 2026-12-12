@@ -17,6 +17,17 @@
       sha256 = "sha256-1EoC5t+8KjNmwKg5lFLig26tzCnp2byhkeGjctVdRls=";
     };
   };
+  flow = {
+    pname = "flow";
+    version = "v1.2.0";
+    src = fetchFromGitHub {
+      owner = "programmersd21";
+      repo = "flow";
+      rev = "v1.2.0";
+      fetchSubmodules = false;
+      sha256 = "sha256-n1tm99YNPt8QCGrnS8v0xvzeQxrq/lzSqp91/DySmhY=";
+    };
+  };
   ghost = {
     pname = "ghost";
     version = "v0.3.1";

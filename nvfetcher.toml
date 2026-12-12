@@ -30,3 +30,7 @@ src.manual = "v0.4.1"
 fetch.github = "inunix3/rxpipes"
 src.manual = "v1.3.0"
 
+
+[flow]
+fetch.github = "programmersd21/flow"
+src.manual = "v1.2.0"
