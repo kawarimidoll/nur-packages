@@ -10,7 +10,7 @@
 | Package | Version | Description |
 |---------|---------|-------------|
 | difit | v5.0.12 | A lightweight CLI tool to display Git diffs in GitHub-style web viewer |
-| fff-mcp | 0.11.0 | The fastest and most accurate file search toolkit for AI agents (MCP server) |
+| fff-mcp | 0.12.1 | The fastest and most accurate file search toolkit for AI agents (MCP server) |
 | flow | v1.2.0 | Real-time network bandwidth monitor for the terminal |
 | ghost | v0.3.1 | Simple background process manager for Unix systems |
 | jsmigemo | 0.5.2 | Migemo library for JavaScript - search Japanese text with Roman characters |
