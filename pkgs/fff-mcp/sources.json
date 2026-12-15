@@ -4,11 +4,11 @@
   "platforms": {
     "aarch64-darwin": {
       "binary": "fff-mcp-aarch64-apple-darwin",
-      "hash": "sha256-zGBtlBjPp3ZDdtzXsyoz5kWabLmkcYvjZrAk3Kbp/q0="
+      "hash": "sha256-pFFu7XyCvP725ytZ9j1n0J4sjgfQENBol5YqcJt27Xo="
     },
     "x86_64-darwin": {
       "binary": "fff-mcp-x86_64-apple-darwin",
-      "hash": "sha256-Mzd6j5ZELryLBtO9KGPPZqUg+XozcA4PuFoJ3XmI6GI="
+      "hash": "sha256-8j+tYtZchbD5qXDmGe9LXmbaMlzHOQiSe0KXCcd89k0="
     }
   }
 }
