@@ -21,7 +21,7 @@
 | rustmigemo | v0.1.6 | Migemo library and CLI written in Rust |
 | rxpipes | v1.3.0 | 2D recreation of the ancient Pipes screensaver for terminals |
 | stormy | v0.3.3 | A minimal, customizable neofetch-like weather CLI |
-| zabrze | 0.7.3 | Zsh abbreviation expansion plugin |
+| zabrze | 0.7.4 | Zsh abbreviation expansion plugin |
 | zmx | 1.0.2 | Session attach/detach for the terminal |
 <!-- packages-table-end -->
 
