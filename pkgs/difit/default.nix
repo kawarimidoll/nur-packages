@@ -13,7 +13,7 @@
   lib,
   stdenv,
   nodejs,
-  pnpm,
+  pnpm_11,
   pnpmConfigHook,
   fetchPnpmDeps,
   makeWrapper,
@@ -24,15 +24,16 @@ stdenv.mkDerivation (finalAttrs: {
 
   nativeBuildInputs = [
     nodejs
-    pnpm
+    pnpm_11
     pnpmConfigHook
     makeWrapper
   ];
 
   pnpmDeps = fetchPnpmDeps {
     inherit (finalAttrs) pname version src;
-    hash = "sha256-yYQTuv42XZpmD73F5yHAKOnMY220zczduDb4nOuwzDY=";
-    fetcherVersion = 3;
+    pnpm = pnpm_11;
+    hash = "sha256-mEThd++/miDYbF9Sv1uGe+cUPsjqWZUeEvj0WWJAUNI=";
+    fetcherVersion = 5;
   };
 
   buildPhase = ''
@@ -47,6 +48,8 @@ stdenv.mkDerivation (finalAttrs: {
 
     mkdir -p $out/lib/node_modules/difit
     cp -r dist node_modules package.json $out/lib/node_modules/difit/
+    # The workspace link to packages/vscode dangles, as that package is not installed
+    rm -f $out/lib/node_modules/difit/node_modules/.pnpm/node_modules/difit-vscode
 
     mkdir -p $out/bin
     makeWrapper ${nodejs}/bin/node $out/bin/difit \
