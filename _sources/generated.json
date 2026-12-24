@@ -41,6 +41,21 @@
         },
         "version": "v1.2.0"
     },
+    "freehand": {
+        "cargoLock": null,
+        "date": null,
+        "extract": null,
+        "name": "freehand",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "name": null,
+            "sha256": "sha256-gynoSpiX08FuYjVEYr0PnA/ALiV1Gt3XyBlcZP3Fr7U=",
+            "type": "url",
+            "url": "https://pypi.org/packages/source/f/freehand_ai/freehand_ai-0.1.6.tar.gz"
+        },
+        "version": "0.1.6"
+    },
     "ghost": {
         "cargoLock": null,
         "date": null,

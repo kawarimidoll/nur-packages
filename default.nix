@@ -20,6 +20,7 @@ in
 
   difit = pkgs.callPackage ./pkgs/difit { inherit sources; };
   flow = pkgs.callPackage ./pkgs/flow { inherit sources; };
+  freehand = pkgs.callPackage ./pkgs/freehand { inherit sources; };
   ghost = pkgs.callPackage ./pkgs/ghost { inherit sources; };
   lolcrab = pkgs.callPackage ./pkgs/lolcrab { inherit sources; };
   jsmigemo = pkgs.callPackage ./pkgs/jsmigemo { inherit sources; };

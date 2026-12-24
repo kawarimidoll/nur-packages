@@ -34,3 +34,7 @@ src.manual = "v1.3.0"
 [flow]
 fetch.github = "programmersd21/flow"
 src.manual = "v1.2.0"
+
+[freehand]
+fetch.pypi = "freehand_ai"
+src.manual = "0.1.6"

@@ -28,6 +28,14 @@
       sha256 = "sha256-n1tm99YNPt8QCGrnS8v0xvzeQxrq/lzSqp91/DySmhY=";
     };
   };
+  freehand = {
+    pname = "freehand";
+    version = "0.1.6";
+    src = fetchurl {
+      url = "https://pypi.org/packages/source/f/freehand_ai/freehand_ai-0.1.6.tar.gz";
+      sha256 = "sha256-gynoSpiX08FuYjVEYr0PnA/ALiV1Gt3XyBlcZP3Fr7U=";
+    };
+  };
   ghost = {
     pname = "ghost";
     version = "v0.3.1";

@@ -34,6 +34,15 @@
     },
     {
       "customType": "regex",
+      "fileMatch": ["nvfetcher\\.toml$"],
+      "matchStrings": [
+        "\\[(?<depName>[^\\]]+)\\]\\nfetch\\.pypi\\s*=\\s*\"(?<packageName>[^\"]+)\"\\nsrc\\.manual\\s*=\\s*\"(?<currentValue>[^\"]+)\""
+      ],
+      "datasourceTemplate": "pypi",
+      "versioningTemplate": "pep440"
+    },
+    {
+      "customType": "regex",
       "fileMatch": ["pkgs/.*/sources\\.json$"],
       "matchStrings": [
         "\"repo\":\\s*\"(?<depName>[^\"]+)\"[\\s\\S]*?\"tag\":\\s*\"(?<currentValue>[^\"]+)\""

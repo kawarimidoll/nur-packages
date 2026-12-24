@@ -12,6 +12,7 @@
 | difit | v5.0.12 | A lightweight CLI tool to display Git diffs in GitHub-style web viewer |
 | fff-mcp | 0.12.1 | The fastest and most accurate file search toolkit for AI agents (MCP server) |
 | flow | v1.2.0 | Real-time network bandwidth monitor for the terminal |
+| freehand | 0.1.6 | An agent harness that leaves the decisions to the model, including what stays in its context |
 | ghost | v0.3.1 | Simple background process manager for Unix systems |
 | jsmigemo | 0.5.2 | Migemo library for JavaScript - search Japanese text with Roman characters |
 | kakehashi | 1.0.0 | Language server that bridges the gap between languages, editors, and tooling |
