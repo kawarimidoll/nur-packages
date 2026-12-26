@@ -4,19 +4,19 @@
   "platforms": {
     "x86_64-linux": {
       "binary": "lightpanda-x86_64-linux",
-      "hash": "sha256-crLQK53t29Fo6a717ldjb9AWWFQT0m9tWEbUiUQ0PoI="
+      "hash": "sha256-hzRmKHGSnFZlFnCkzjgtWgjoqnAdtc/zM//4KWoewSA="
     },
     "aarch64-linux": {
       "binary": "lightpanda-aarch64-linux",
-      "hash": "sha256-PkgyTynoiU43eU8y1habj1ppu77aR0Q4n4UR8M5sEmA="
+      "hash": "sha256-iw9Hl/ip+QvPqOdre/BWAzld8oLNn9Fx3w1SKnkt5D4="
     },
     "x86_64-darwin": {
       "binary": "lightpanda-x86_64-macos",
-      "hash": "sha256-LqtQkOFgxImmvzI0iTUBHysxkcbWv+3mY4hJa5RG8DQ="
+      "hash": "sha256-Pn+CY+JQVNsmuMZm6hxmKKoHcZBoZzfSR0uqpHwz00A="
     },
     "aarch64-darwin": {
       "binary": "lightpanda-aarch64-macos",
-      "hash": "sha256-udXJ7YRz9G526G+r6Py12LThYxHPwwC0VeOdIISd2y4="
+      "hash": "sha256-Crz86SjaqC1/9yNTUavFs/T+kG9c56h9N2XM7R4BylM="
     }
   }
 }
