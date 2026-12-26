@@ -37,4 +37,4 @@ src.manual = "v1.2.0"
 
 [freehand]
 fetch.pypi = "freehand_ai"
-src.manual = "0.1.6"
+src.manual = "0.2.0"
