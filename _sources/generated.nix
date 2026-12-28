@@ -30,10 +30,10 @@
   };
   freehand = {
     pname = "freehand";
-    version = "0.2.0";
+    version = "0.2.1";
     src = fetchurl {
-      url = "https://pypi.org/packages/source/f/freehand_ai/freehand_ai-0.2.0.tar.gz";
-      sha256 = "sha256-dHGU3qes+EQbWw8jOSSyCCkSlQITJcpYE7XlHjDnxAk=";
+      url = "https://pypi.org/packages/source/f/freehand_ai/freehand_ai-0.2.1.tar.gz";
+      sha256 = "sha256-TguoKvUosurR2oBDY9a0JWocrQTocRjh1X/hCrwj04g=";
     };
   };
   ghost = {
