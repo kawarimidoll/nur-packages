@@ -1,6 +1,6 @@
 {
   "repo": "atusy/kakehashi",
-  "tag": "v1.0.0",
+  "tag": "v1.1.0",
   "platforms": {
     "aarch64-darwin": {
       "binary": "kakehashi-v${version}-aarch64-apple-darwin.tar.gz",
